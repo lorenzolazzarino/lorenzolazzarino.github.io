@@ -525,6 +525,11 @@
     font-size: 1.2rem;
 }
 
+/* Fixed gap: a percentage row-gap grows with the number of talks and squeezes/crops each entry */
+.talks-megacontainer {
+    gap: 3rem;
+}
+
 .pdf-viewer {
     border: none;
     margin: 10px 0;
