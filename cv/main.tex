@@ -59,7 +59,7 @@
   {}{0pt}{}
 \titlespacing*{\subsection}{3.1cm}{0.55em}{0.3em}
 
-\newcommand{\pipe}{\textcolor{cvLink}{\rule[-0.2ex]{0.8pt}{1.15ex}}}
+\newcommand{\pipe}{\textcolor{cvLink}{\textbf{\textperiodcentered}}}
 \newcommand{\cvdate}[1]{\textcolor{cvMuted}{\ttfamily\footnotesize #1}}
 \newcommand{\cvplace}[1]{\textcolor{cvText}{#1}}
 \newcommand{\cvtitle}[1]{\textcolor{cvAccent}{\textbf{#1}}}
@@ -68,9 +68,10 @@
 \newcommand{\me}{\textbf{L. Lazzarino}}
 
 \newcolumntype{L}{>{\raggedleft\arraybackslash}p{2.55cm}@{\hspace{0.55cm}}}
+\newcolumntype{R}{>{\raggedright\arraybackslash\hyphenpenalty=10000\exhyphenpenalty=10000}X}
 
 \newcommand{\pubentry}[4]{%
-  \begin{tabularx}{\linewidth}{@{}LX@{}}
+  \begin{tabularx}{\linewidth}{@{}LR@{}}
     \cvdate{[#1]} & \cvtitle{#2}\\[-0.05em]
     & #3\\[-0.05em]
     & \textcolor{cvMuted}{#4}
@@ -81,10 +82,10 @@
 \newcommand{\cvhead}[3]{\cvdate{#1} & \cvtitle{#2}\ifstrempty{#3}{}{\hfill\hspace{0.6em}\cvplace{#3}}}
 \newcommand{\cventry}[4]{%
   \ifstrempty{#4}{%
-    \begin{tabularx}{\linewidth}{@{}LX@{}}
+    \begin{tabularx}{\linewidth}{@{}LR@{}}
       \cvhead{#1}{#2}{#3}
     \end{tabularx}}{%
-    \begin{tabularx}{\linewidth}{@{}LX@{}}
+    \begin{tabularx}{\linewidth}{@{}LR@{}}
       \cvhead{#1}{#2}{#3}\\[-0.05em]
       & \textcolor{cvMuted}{#4}
     \end{tabularx}}\par\vspace{0.34em}%
@@ -93,14 +94,14 @@
 % Exchange programme nested under a degree.
 \newcommand{\cvsubentry}[3]{%
   \vspace{-0.15em}%
-  \begin{tabularx}{\linewidth}{@{}LX@{}}
-    & \pipe\enspace\textcolor{cvAccent}{\textbf{#1}}\hfill\hspace{0.6em}\cvplace{#2}%
-    \ifstrempty{#3}{}{\\[-0.05em] & \hspace{0.9em}\textcolor{cvMuted}{#3}}
+  \begin{tabularx}{\linewidth}{@{}LR@{}}
+    \cvdate{exchange} & \textcolor{cvAccent}{\textbf{#1}}\hfill\hspace{0.6em}\cvplace{#2}%
+    \ifstrempty{#3}{}{\\[-0.05em] & \textcolor{cvMuted}{#3}}
   \end{tabularx}\par\vspace{0.34em}%
 }
 
 \newcommand{\talkentry}[4]{%
-  \begin{tabularx}{\linewidth}{@{}LX@{}}
+  \begin{tabularx}{\linewidth}{@{}LR@{}}
     \cvdate{#1} & \cvtitle{#2}\\[-0.05em]
     & \textit{#3}\enspace\pipe\enspace\textcolor{cvMuted}{#4}
   \end{tabularx}\par\vspace{0.29em}%
@@ -118,11 +119,11 @@
   {\fontsize{26}{30}\selectfont\bfseries\color{cvAccent} Lorenzo Lazzarino}%
   \enspace{\small\itshape\color{cvMuted}(he/him)}\par
   \vspace{0.45em}
-  {\large PhD student\enspace\pipe\enspace University of Oxford\enspace\pipe\enspace STFC}
+  {\normalsize PhD student\enspace\pipe\enspace University of Oxford\enspace\pipe\enspace STFC}
 \end{minipage}%
 \hfill
 \begin{minipage}[b]{0.38\linewidth}
-  \raggedleft\ttfamily\footnotesize\renewcommand{\baselinestretch}{1.25}\selectfont
+  \raggedleft\ttfamily\small\renewcommand{\baselinestretch}{1.2}\selectfont
   \plainlink{mailto:lazzarino@maths.ox.ac.uk}{lazzarino@maths.ox.ac.uk}\par
   \plainlink{https://lorenzolazzarino.eu}{lorenzolazzarino.eu}\par
   \plainlink{https://github.com/lorenzolazzarino}{github.com/lorenzolazzarino}\par
@@ -131,13 +132,11 @@
 \vspace{0.5em}
 {\color{cvAccent}\rule{\linewidth}{1.2pt}}
 
-\vspace{0.4em}
-% Research summary
-\setlength{\fboxsep}{1.0em}
-\colorbox{OxfordShell}{%
-  \begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
-    I am a final-year PhD student in Numerical Mathematics at the University of Oxford, advised by Yuji Nakatsukasa and Hussam Al Daas (STFC). I work on randomized numerical linear algebra, specifically on \emph{low-rank approximation when the matrix can only be accessed partially}. My results include structured perturbation bounds explaining when generalized Nyström extracts accurate singular values, cheap a-posteriori error estimators for generalized Nyström that avoid an additional full pass over the matrix and for CUR that require only a few extra column samples, and CUR-based subsampling that recovers synchrotron spectro-microscopy data from only 4--6\% of the measurements.
-  \end{minipage}}
+\vspace{0.6em}
+% Research summary on the same grid as the entries.
+\begin{tabularx}{\linewidth}{@{}LR@{}}
+  \cvdate{research} & I work on randomized numerical linear algebra, specifically on \emph{low-rank approximation when the matrix can only be accessed partially}. My results include structured perturbation bounds explaining when generalized Nyström extracts accurate singular values, cheap a-posteriori error estimators for generalized Nyström that avoid an additional full pass over the matrix and for CUR that require only a few extra column samples, and CUR-based subsampling that recovers synchrotron spectro-microscopy data from only 4--6\% of the measurements.
+\end{tabularx}
 
 \section{Education}
 
@@ -157,7 +156,7 @@
 
 \pubentry{4}{Efficient error estimators for generalized Nyström}{\me, K. J. Pearce, N. Pritchard}{\textit{ENUMATH 2025 Proceedings}, accepted, 2026.\enspace\cvlink{https://arxiv.org/abs/2601.11493}{arXiv}}
 
-\pubentry{3}{Preconditioned normal equations for solving discretised partial differential equations}{\me, Y. Nakatsukasa, U. Zerbinati}{\textit{SIAM Journal on Scientific Computing}, accepted, 2025.\enspace\cvlink{https://arxiv.org/abs/2502.17626v2}{arXiv}\ \cvlink{https://github.com/UZerbinati/normalPreconditioning}{code}}
+\pubentry{3}{Preconditioned normal equations for solving discretised partial differential equations}{\me, Y. Nakatsukasa, U. Zerbinati}{\textit{SIAM Journal on Scientific Computing}, accepted, 2026.\enspace\cvlink{https://arxiv.org/abs/2502.17626v2}{arXiv}\ \cvlink{https://github.com/UZerbinati/normalPreconditioning}{code}}
 
 \pubentry{2}{Matrix perturbation analysis of methods for extracting singular values from approximate singular subspaces}{\me, H. Al Daas, Y. Nakatsukasa}{\textit{SIAM Journal on Matrix Analysis and Applications}, 2025.\enspace\cvlink{https://epubs.siam.org/doi/abs/10.1137/24M169343X}{paper}\ \cvlink{https://github.com/lorenzolazzarino/Extracting-accurate-singular-values-from-subspaces}{code}}
 
@@ -168,15 +167,17 @@
 \clearpage
 \section{Teaching}
 
-\cventry{2024--2026}{Tutor, Numerical Linear Algebra}{University of Oxford}{Part C (MT 2026); MSc in Mathematical Modelling and Scientific Computing (MT 2024, MT 2025). Lecturer: Y. Nakatsukasa.}
+\cventry{2024--2026}{Tutor, Numerical Linear Algebra}{University of Oxford}{Biweekly problem classes over one term, across several class groups. Part C (MT 2026, approx.\ 15 students); MSc in Mathematical Modelling and Scientific Computing (MT 2024, MT 2025, approx.\ 30 students). Lecturer: Y. Nakatsukasa.}
 
-\cventry{2026}{Mentor, Directed Reading Programme}{University of Oxford}{Reading programme based on Pearce and Martinsson (2025).}
+\cventry{2026}{Mentor, Directed Reading Programme}{University of Oxford}{Weekly small-group sessions over one term, guiding undergraduates through a research-level reading.}
 
 \cventry{2024}{Marker / Teaching Assistant, Continuous Optimization}{University of Oxford}{Lecturer: C. Cartis.}
 
 \cventry{2023}{Marker, Numerical Linear Algebra}{University of Oxford}{Lecturer: J. Tanner.}
 
-\section{Awards}
+\section{Awards and Funding}
+
+\subsection{Awards}
 
 \cventry{2026}{Departmental Teaching Award}{University of Oxford}{In recognition of excellent performance and achievement in teaching in the Mathematical Institute.}
 
@@ -184,12 +185,27 @@
 
 \cventry{2022}{Scholarship for Outstanding Academic Achievements}{Charles University}{In recognition of the excellent academic results in the previous year of study.}
 
-\section{Funding}
+\subsection{Funding}
 
-\cventry{2023--2027}{Ada Lovelace Centre Scholarship}{STFC}{}
+\cventry{2023--2027}{Ada Lovelace Centre Scholarship}{STFC}{Fully funded DPhil studentship.}
 
 \cventry{2022--2023}{Student Faculty Grant}{Faculty of Mathematics and Physics, Charles University}{}
 
+\section{Referee Experience}
+
+\cventry{2026}{SIAM Journal on Scientific Computing}{1 review}{}
+
+\cventry{2025}{Journal of Mathematical Analysis and Applications}{2 reviews}{}
+
+\cventry{2024}{Linear Algebra and its Applications}{1 review}{}
+
+\section{Academic Activities}
+
+\cventry{2026--2027}{Co-organizer, Numerical Analysis Group Internal Seminar}{University of Oxford}{With Kars Knook.}
+
+\cventry{2024}{Participant, Gene Golub SIAM Summer School}{Quito, Ecuador}{}
+
+\clearpage
 \section{Talks}
 
 \subsection{Invited seminars}
@@ -209,24 +225,13 @@
 
 \subsection{Other talks and posters}
 
-\talkentry{04 Jun 2026}{Error estimations for randomized low-rank approximations}{Numerical Analysis Group Internal Seminar}{University of Oxford}
+\talkentry{04 Jun 2026}{Error estimation for randomized low-rank approximations}{Numerical Analysis Group Internal Seminar}{University of Oxford}
 \talkentry{11 May 2026}{Error estimation for randomized low-rank approximations}{PhD Showcase}{RAL Campus}
 \talkentry{17 Mar 2026}{Reducing acquisition time and radiation damage through data-driven experimental design in spectro-microscopy (poster)}{STEM for BRITAIN}{House of Commons, UK Parliament}
-\talkentry{05 Jun 2025}{Reducing acquisition time and radiation damage: data-driven subsampling for spectromicroscopy}{Numerical Analysis Group Internal Seminar}{University of Oxford}
-\talkentry{05 Mar 2024}{Error bound on singular values approximations by generalized Nyström}{Numerical Analysis Group Internal Seminar}{University of Oxford}
+\talkentry{05 Jun 2025}{Reducing acquisition time and radiation damage: data-driven subsampling for spectro-microscopy}{Numerical Analysis Group Internal Seminar}{University of Oxford}
+\talkentry{05 Mar 2024}{Error bound on singular value approximations by generalized Nyström}{Numerical Analysis Group Internal Seminar}{University of Oxford}
 
-\section{Academic Activities}
-
-\cventry{2026--2027}{Co-organizer, Numerical Analysis Group Internal Seminar}{University of Oxford}{Co-organizer with Kars Knook.}
-
-\cventry{2024}{Participant, Gene Golub SIAM Summer School}{Quito, Ecuador}{}
-
-\section{Referee Experience}
-
-\cventry{2026}{SIAM Journal on Scientific Computing}{}{1 peer review.}
-
-\cventry{2025}{Journal of Mathematical Analysis and Applications}{}{2 peer reviews.}
-
-\cventry{2024}{Linear Algebra and its Applications}{}{1 peer review.}
+\vfill
+{\footnotesize\color{cvMuted}\textit{Autorizzo il trattamento dei miei dati personali presenti nel CV ai sensi del Decreto Legislativo 30 giugno 2003, n.~196, e del Regolamento (UE) 2016/679 (GDPR).}\par}
 
 \end{document}

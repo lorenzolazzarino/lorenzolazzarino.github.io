@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.7.22)  25 DEC 2026 08:18
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.7.22)  25 DEC 2026 09:08
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -363,24 +363,24 @@ File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 114.
-LaTeX Font Info:    ... okay on input line 114.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
 \c@mv@tabular=\count283
 \c@mv@boldtabular=\count284
 
@@ -418,19 +418,19 @@ LaTeX Font Info:    ... okay on input line 114.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 114.
-Package microtype Info: Applying patch `item' on input line 114.
-Package microtype Info: Applying patch `toc' on input line 114.
-Package microtype Info: Applying patch `eqnum' on input line 114.
-Package microtype Info: Applying patch `footnote' on input line 114.
-Package microtype Info: Applying patch `verbatim' on input line 114.
+LaTeX Info: Redefining \microtypecontext on input line 115.
+Package microtype Info: Applying patch `item' on input line 115.
+Package microtype Info: Applying patch `toc' on input line 115.
+Package microtype Info: Applying patch `eqnum' on input line 115.
+Package microtype Info: Applying patch `footnote' on input line 115.
+Package microtype Info: Applying patch `verbatim' on input line 115.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: Automatic font expansion enabled (level 2),
 (microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
 Package microtype Info: Using default expansion set `alltext-nott'.
-LaTeX Info: Redefining \showhyphens on input line 114.
+LaTeX Info: Redefining \showhyphens on input line 115.
 Package microtype Info: No adjustment of tracking.
 Package microtype Info: No adjustment of interword spacing.
 Package microtype Info: No adjustment of character kerning.
@@ -452,107 +452,137 @@ Package microtype Info: Loading generic protrusion settings for font family
 \makeMPintoPDFobject=\count290
 \everyMPtoPDFconversion=\toks30
 )
-Package hyperref Info: Link coloring ON on input line 114.
+Package hyperref Info: Link coloring ON on input line 115.
  (./main.out) (./main.out)
 \@outlinefile=\write3
 \openout3 = `main.out'.
 
 LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
-(Font)              scaled to size 26.0pt on input line 118.
+(Font)              scaled to size 26.0pt on input line 119.
 LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/b/n' will be
-(Font)              scaled to size 26.0pt on input line 118.
+(Font)              scaled to size 26.0pt on input line 119.
 LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
-(Font)              scaled to size 9.0pt on input line 119.
+(Font)              scaled to size 9.0pt on input line 120.
 LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
-(Font)              scaled to size 9.0pt on input line 119.
-LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
-(Font)              scaled to size 12.0pt on input line 121.
-LaTeX Font Info:    Trying to load font information for T1+FiraMono-TOsF on inp
-ut line 125.
+(Font)              scaled to size 9.0pt on input line 120.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/b/n' will be
+(Font)              scaled to size 10.0pt on input line 122.
+LaTeX Font Info:    Trying to load font information for TS1+LibertinusSerif-TLF
+ on input line 122.
 
-(/usr/share/texlive/texmf-dist/tex/latex/fira/T1FiraMono-TOsF.fd
+(/usr/share/texlive/texmf-dist/tex/latex/libertinus-type1/TS1LibertinusSerif-TL
+F.fd
+File: TS1LibertinusSerif-TLF.fd 2022/11/07 (autoinst) Font definitions for TS1/
+LibertinusSerif-TLF.
+)
+LaTeX Font Info:    Font shape `TS1/LibertinusSerif-TLF/b/n' will be
+(Font)              scaled to size 10.0pt on input line 122.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `LibertinusSerif-TLF' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Trying to load font information for T1+FiraMono-TOsF on inp
+ut line 126.
+ (/usr/share/texlive/texmf-dist/tex/latex/fira/T1FiraMono-TOsF.fd
 File: T1FiraMono-TOsF.fd 2019/10/10 (autoinst) Font definitions for T1/FiraMono
 -TOsF.
 )
 LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/m/n' in size <10> not availabl
 e
 (Font)              Font shape `T1/FiraMono-TOsF/regular/n' tried instead on in
-put line 125.
+put line 126.
 LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/regular/n' will be
-(Font)              scaled to size 8.6pt on input line 125.
+(Font)              scaled to size 8.6pt on input line 126.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `FiraMono-TOsF' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/m/n' in size <8> not available
-
-(Font)              Font shape `T1/FiraMono-TOsF/regular/n' tried instead on in
-put line 125.
-LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/regular/n' will be
-(Font)              scaled to size 6.88pt on input line 125.
-LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
-(Font)              scaled to size 10.0pt on input line 140.
-
-(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg
-File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
-(RS)
-)
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 140.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 140.
-LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/m/n' in size <12> not availabl
-e
-(Font)              Font shape `T1/FiraMono-TOsF/regular/n' tried instead on in
-put line 142.
-LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/regular/n' will be
-(Font)              scaled to size 10.32pt on input line 142.
-LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/b/n' in size <12> not availabl
-e
-(Font)              Font shape `T1/FiraMono-TOsF/bold/n' tried instead on input
- line 142.
-LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/bold/n' will be
-(Font)              scaled to size 10.32pt on input line 142.
 LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/m/n' in size <9> not available
 
 (Font)              Font shape `T1/FiraMono-TOsF/regular/n' tried instead on in
-put line 154.
+put line 126.
 LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/regular/n' will be
-(Font)              scaled to size 7.74pt on input line 154.
+(Font)              scaled to size 7.74pt on input line 126.
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/m/n' in size <12> not availabl
+e
+(Font)              Font shape `T1/FiraMono-TOsF/regular/n' tried instead on in
+put line 141.
+LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/regular/n' will be
+(Font)              scaled to size 10.32pt on input line 141.
+LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/b/n' in size <12> not availabl
+e
+(Font)              Font shape `T1/FiraMono-TOsF/bold/n' tried instead on input
+ line 141.
+LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/bold/n' will be
+(Font)              scaled to size 10.32pt on input line 141.
+LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/b/n' in size <8> not available
+
+(Font)              Font shape `T1/FiraMono-TOsF/bold/n' tried instead on input
+ line 167.
+LaTeX Font Info:    Font shape `T1/FiraMono-TOsF/bold/n' will be
+(Font)              scaled to size 6.88pt on input line 167.
+LaTeX Font Info:    Trying to load font information for TS1+FiraMono-TOsF on in
+put line 167.
+
+(/usr/share/texlive/texmf-dist/tex/latex/fira/TS1FiraMono-TOsF.fd
+File: TS1FiraMono-TOsF.fd 2019/10/10 (autoinst) Font definitions for TS1/FiraMo
+no-TOsF.
+)
+LaTeX Font Info:    Font shape `TS1/FiraMono-TOsF/b/n' in size <8> not availabl
+e
+(Font)              Font shape `TS1/FiraMono-TOsF/bold/n' tried instead on inpu
+t line 167.
+LaTeX Font Info:    Font shape `TS1/FiraMono-TOsF/bold/n' will be
+(Font)              scaled to size 6.88pt on input line 167.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `FiraMono-TOsF' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-di
 st/fonts/enc/dvips/libertinus-type1/lbts_sfissr.enc}{/usr/share/texlive/texmf-d
 ist/fonts/enc/dvips/libertinus-type1/lbts_nufysp.enc}{/usr/share/texlive/texmf-
 dist/fonts/enc/dvips/libertinus-type1/lbts_75t36g.enc}{/usr/share/texlive/texmf
--dist/fonts/enc/dvips/fira/fir_d4q673.enc}] [2
+-dist/fonts/enc/dvips/libertinus-type1/lbts_63ftwl.enc}{/usr/share/texlive/texm
+f-dist/fonts/enc/dvips/fira/fir_d4q673.enc}{/usr/share/texlive/texmf-dist/fonts
+/enc/dvips/fira/fir_ikmdpu.enc}] [2
 
-] [3] (./main.aux)
+]
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/n' will be
+(Font)              scaled to size 8.0pt on input line 235.
+LaTeX Font Info:    Font shape `T1/LibertinusSerif-TLF/m/it' will be
+(Font)              scaled to size 8.0pt on input line 235.
+ [3
+
+] (./main.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 47A327BD71DD4AADD324465AADF74DAF;1581.
+(rerunfilecheck)             Checksum: B542621FFF861E24B6F8138971AB86AB;1749.
  ) 
 Here is how much of TeX's memory you used:
- 12849 strings out of 475509
- 209561 string characters out of 5776664
- 1951975 words of memory out of 5000000
- 34647 multiletter control sequences out of 15000+600000
- 609215 words of font info for 104 fonts, out of 8000000 for 9000
+ 12955 strings out of 475509
+ 212731 string characters out of 5776664
+ 1950975 words of memory out of 5000000
+ 34732 multiletter control sequences out of 15000+600000
+ 615991 words of font info for 112 fonts, out of 8000000 for 9000
  395 hyphenation exceptions out of 8191
- 75i,12n,79p,1193b,533s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,11n,79p,1193b,474s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/fira/FiraMono-Bold.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/fira/FiraMono-Regular.pfb></usr/s
 hare/texlive/texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSerif-Bol
 d.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/libertinus-type1/Libert
 inusSerif-Italic.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/libertin
 us-type1/LibertinusSerif-Regular.pfb>
-Output written on main.pdf (3 pages, 359737 bytes).
+Output written on main.pdf (3 pages, 362296 bytes).
 PDF statistics:
- 132 PDF objects out of 1000 (max. 8388607)
- 101 compressed objects within 2 object streams
- 17 named destinations out of 1000 (max. 500000)
- 32873 words of extra memory for PDF output out of 35830 (max. 10000000)
+ 144 PDF objects out of 1000 (max. 8388607)
+ 111 compressed objects within 2 object streams
+ 18 named destinations out of 1000 (max. 500000)
+ 40049 words of extra memory for PDF output out of 42996 (max. 10000000)
 
