@@ -8,7 +8,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage{libertinus-type1}
 \usepackage[scale=0.86]{FiraMono}
-\usepackage[a4paper,top=1.9cm,bottom=1.5cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage[a4paper,top=1.3cm,bottom=1.2cm,left=1.7cm,right=1.7cm]{geometry}
 \usepackage{microtype}
 \usepackage{enumitem}
 \usepackage{tabularx}
@@ -45,14 +45,14 @@
 
 \setlength{\parindent}{0pt}
 \setlist[itemize]{leftmargin=1.25em,itemsep=0.12em,topsep=0.18em}
-\renewcommand{\arraystretch}{1.12}
+\renewcommand{\arraystretch}{1.08}
 
 % Section headings: monospace, Oxford blue, thin stone rule.
 \titleformat{\section}
   {\ttfamily\large\bfseries\color{cvAccent}}
   {}{0pt}{}
   [\vspace{-0.75em}{\color{cvRule}\rule{\linewidth}{0.6pt}}]
-\titlespacing*{\section}{0pt}{1.2em}{0.15em}
+\titlespacing*{\section}{0pt}{1.0em}{0.15em}
 
 \titleformat{\subsection}
   {\ttfamily\small\color{OxfordMidBlue}}
@@ -65,17 +65,21 @@
 \newcommand{\cvtitle}[1]{\textcolor{cvAccent}{\textbf{#1}}}
 \newcommand{\cvlink}[2]{\href{#1}{\ttfamily\small[#2]}}
 \newcommand{\plainlink}[2]{\href{#1}{\textcolor{cvText}{#2}}}
+\newcommand{\collab}[1]{{\small\textcolor{cvMuted}{#1}}}
 \newcommand{\me}{\textbf{L. Lazzarino}}
 
 \newcolumntype{L}{>{\raggedleft\arraybackslash}p{2.55cm}@{\hspace{0.55cm}}}
 \newcolumntype{R}{>{\raggedright\arraybackslash\hyphenpenalty=10000\exhyphenpenalty=10000}X}
 
-\newcommand{\pubentry}[4]{%
+\newcommand{\contrib}[1]{{\small\textcolor{OxfordMidBlue}{\textit{#1}}}}
+\newcommand{\lead}{\enspace\pipe\enspace\contrib{Lead author}}
+\newcommand{\pubentry}[5]{%
   \begin{tabularx}{\linewidth}{@{}LR@{}}
     \cvdate{[#1]} & \cvtitle{#2}\\[-0.05em]
     & #3\\[-0.05em]
-    & \textcolor{cvMuted}{#4}
-  \end{tabularx}\par\vspace{0.34em}%
+    & \textcolor{cvMuted}{#4}%
+    \ifstrempty{#5}{}{\\[-0.05em] & \contrib{#5}}
+  \end{tabularx}\par\vspace{0.25em}%
 }
 
 % Second row only when there is a description (no blank gaps).
@@ -91,12 +95,20 @@
     \end{tabularx}}\par\vspace{0.34em}%
 }
 
+% Education: start date beside the title, end date beside the description.
+\newcommand{\eduentry}[5]{%
+  \begin{tabularx}{\linewidth}{@{}LR@{}}
+    \cvdate{#1--#2} & \cvtitle{#3}\hfill\hspace{0.6em}\cvplace{#4}\\[-0.05em]
+    & \textcolor{cvMuted}{#5}
+  \end{tabularx}\par\vspace{0.34em}%
+}
+
 % Exchange programme nested under a degree.
-\newcommand{\cvsubentry}[3]{%
+\newcommand{\cvsubentry}[5]{%
   \vspace{-0.15em}%
   \begin{tabularx}{\linewidth}{@{}LR@{}}
-    \cvdate{exchange} & \textcolor{cvAccent}{\textbf{#1}}\hfill\hspace{0.6em}\cvplace{#2}%
-    \ifstrempty{#3}{}{\\[-0.05em] & \textcolor{cvMuted}{#3}}
+    \cvdate{#1--#2} & \textcolor{cvAccent}{\textbf{#3}}\hfill\hspace{0.6em}\cvplace{#4}%
+    \ifstrempty{#5}{}{\\[-0.05em] & \textcolor{cvMuted}{#5}}
   \end{tabularx}\par\vspace{0.34em}%
 }
 
@@ -105,6 +117,22 @@
     \cvdate{#1} & \cvtitle{#2}\\[-0.05em]
     & \textit{#3}\enspace\pipe\enspace\textcolor{cvMuted}{#4}
   \end{tabularx}\par\vspace{0.29em}%
+}
+
+% Same talk given at several venues: one title, venues listed below.
+\newcommand{\talkvenue}[3]{\textit{#1}\enspace\pipe\enspace\textcolor{cvMuted}{#2, #3}}
+\newcommand{\talkgroup}[3]{%
+  \begin{tabularx}{\linewidth}{@{}LR@{}}
+    \cvdate{#1} & \cvtitle{#2}\\[-0.05em]
+    & #3
+  \end{tabularx}\par\vspace{0.29em}%
+}
+
+% Compact one-line talk (venue only).
+\newcommand{\talkline}[3]{%
+  \begin{tabularx}{\linewidth}{@{}LR@{}}
+    \cvdate{#1} & \textit{#2}\enspace\pipe\enspace\textcolor{cvMuted}{#3}
+  \end{tabularx}\par\vspace{0.1em}%
 }
 
 \pagestyle{fancy}
@@ -135,45 +163,57 @@
 \vspace{0.6em}
 % Research summary on the same grid as the entries.
 \begin{tabularx}{\linewidth}{@{}LR@{}}
-  \cvdate{research} & I work on randomized numerical linear algebra, specifically on \emph{low-rank approximation when the matrix can only be accessed partially}. My results include structured perturbation bounds explaining when generalized Nyström extracts accurate singular values, cheap a-posteriori error estimators for generalized Nyström that avoid an additional full pass over the matrix and for CUR that require only a few extra column samples, and CUR-based subsampling that recovers synchrotron spectro-microscopy data from only 4--6\% of the measurements.
+  \cvdate{research} & I work on randomized numerical linear algebra, in particular column subset selection, CUR and low-rank approximation when the matrix can only be accessed through a few entries, rows or columns. I developed selection methods, computable error estimators and perturbation theory results. Our CUR-based subsampling recovers spectro-microscopy data from 4--6\% of the measurements and is available to users at the I14 beamline, Diamond Light Source.
 \end{tabularx}
 
 \section{Education}
 
-\cventry{2023--2027}{DPhil in Mathematics}{University of Oxford, UK}{Thesis: \emph{Less Data, More Structure: On Theory and Applications of Low-Rank Approximation under Restricted Access}. Expected submission: April 2027.\newline Advisors: Yuji Nakatsukasa (Oxford) and Hussam Al Daas (STFC).}
+\eduentry{10/2023}{05/2027}{DPhil in Mathematics}{University of Oxford, UK}{Thesis: \emph{Less Data, More Structure: On Theory and Applications of Low-Rank Approximation under Restricted Access}. Expected completion: May 2027.\newline Advisors: Yuji Nakatsukasa (Oxford) and Hussam Al Daas (STFC).}
 
-\cventry{2021--2023}{MSc in Computational Mathematics}{Charles University, Prague, Czechia}{Graduated with honours. Thesis: \emph{Numerical approximation of the time-ordered exponential for spin dynamic simulation}; supervisor: Stefano Pozza.}
-\cvsubentry{4EU+ Exchange Programme}{Sorbonne University, Paris, France}{Collaboration with Prof. Christian Bonhomme.}
+\eduentry{10/2021}{06/2023}{MSc in Computational Mathematics}{Charles University, Prague, Czechia}{Graduated with honours on 9 June 2023; final mark 1 (Czech scale, 1 = best). Thesis: \emph{Numerical approximation of the time-ordered exponential for spin dynamic simulation}. Supervisor: Stefano Pozza.}
+\cvsubentry{01/2023}{05/2023}{4EU+ Exchange Programme}{Sorbonne University, Paris, France}{Collaboration with Christian Bonhomme.}
 
-\cventry{2017--2021}{BSc in Mathematics}{Università di Milano--Bicocca, Italy}{}
-\cvsubentry{Erasmus+ Exchange Programme}{TU Kaiserslautern, Germany}{}
+\eduentry{10/2017}{06/2021}{BSc in Mathematics}{Università di Milano--Bicocca, Italy}{Graduated on 14 June 2021; final mark 95/110. Thesis: \emph{The Simplex Method}. Supervisor: Alessandro Russo.}
+\cvsubentry{09/2019}{03/2020}{Erasmus+ Exchange Programme}{TU Kaiserslautern, Germany}{}
 
 \section{Publications}
 
 \subsection{Published and accepted}
 
-\pubentry{5}{Reducing acquisition time and radiation damage: data-driven subsampling for spectro-microscopy}{M. Meier, \me, B. Shustin, H. Al Daas, P. Quinn}{\textit{Journal of Synchrotron Radiation}, 2026.\enspace\cvlink{https://journals.iucr.org/s/issues/2026/05/00/bon5003/index.html}{paper}}
+\pubentry{5}{Reducing acquisition time and radiation damage: data-driven subsampling for spectro-microscopy}{M. Meier, \me, B. Shustin, H. Al Daas, P. Quinn}{\textit{Journal of Synchrotron Radiation}, 2026.\enspace\cvlink{https://doi.org/10.1107/S1600577526006491}{doi:10.1107/S1600577526006491}\ \cvlink{https://github.com/ralna/Subsampling_imaging_spectro-microscopy}{code}}{Led the adaptive subsampling component, and contributed to developing the core approach and to the writing.}
 
-\pubentry{4}{Efficient error estimators for generalized Nyström}{\me, K. J. Pearce, N. Pritchard}{\textit{ENUMATH 2025 Proceedings}, accepted, 2026.\enspace\cvlink{https://arxiv.org/abs/2601.11493}{arXiv}}
+\pubentry{4}{Efficient error estimators for generalized Nyström}{\me, K. J. Pearce, N. Pritchard\lead}{\textit{ENUMATH 2025 Proceedings}, accepted, 2026.\enspace\cvlink{https://arxiv.org/abs/2601.11493}{arXiv}\ \cvlink{https://github.com/lorenzolazzarino/loo-estimators-for-gn}{code}}{Initiated the project; derived the estimators and their closed forms; led the experiments and writing.}
 
-\pubentry{3}{Preconditioned normal equations for solving discretised partial differential equations}{\me, Y. Nakatsukasa, U. Zerbinati}{\textit{SIAM Journal on Scientific Computing}, accepted, 2026.\enspace\cvlink{https://arxiv.org/abs/2502.17626v2}{arXiv}\ \cvlink{https://github.com/UZerbinati/normalPreconditioning}{code}}
+\pubentry{3}{Preconditioned normal equations for solving discretised partial differential equations}{\me, Y. Nakatsukasa, U. Zerbinati}{\textit{SIAM Journal on Scientific Computing}, accepted, 2026.\enspace\cvlink{https://arxiv.org/abs/2502.17626v2}{arXiv}\ \cvlink{https://github.com/UZerbinati/normalPreconditioning}{code}}{Co-lead author (with U. Zerbinati): led the NLA formulation, proved the main theorem jointly; co-wrote the paper.}
 
-\pubentry{2}{Matrix perturbation analysis of methods for extracting singular values from approximate singular subspaces}{\me, H. Al Daas, Y. Nakatsukasa}{\textit{SIAM Journal on Matrix Analysis and Applications}, 2025.\enspace\cvlink{https://epubs.siam.org/doi/abs/10.1137/24M169343X}{paper}\ \cvlink{https://github.com/lorenzolazzarino/Extracting-accurate-singular-values-from-subspaces}{code}}
+\pubentry{2}{Matrix perturbation analysis of methods for extracting singular values from approximate singular subspaces}{\me, H. Al Daas, Y. Nakatsukasa\lead}{\textit{SIAM Journal on Matrix Analysis and Applications}, 2025.\enspace\cvlink{https://doi.org/10.1137/24M169343X}{doi:10.1137/24M169343X}\ \cvlink{https://github.com/lorenzolazzarino/Extracting-accurate-singular-values-from-subspaces}{code}}{Developed the perturbation analysis and the singular value bounds; led the experiments and writing.}
 
 \subsection{Preprints}
 
-\pubentry{1}{Blind error estimation for CUR approximation}{\me, K. J. Pearce, N. Pritchard}{\textit{arXiv}, 2026.\enspace\cvlink{https://arxiv.org/abs/2609.23810}{arXiv}}
+\pubentry{1}{Blind error estimation for CUR approximation}{\me, K. J. Pearce, N. Pritchard\lead}{\textit{arXiv}, 2026.\enspace\cvlink{https://arxiv.org/abs/2609.23810}{arXiv}\ \cvlink{https://github.com/lorenzolazzarino/blind-err-cur}{code}}{Initiated the project; led the analysis of the estimator, including the lower bound, and writing.}
 
-\clearpage
-\section{Teaching}
+\section{Ongoing Work}
 
-\cventry{2024--2026}{Tutor, Numerical Linear Algebra}{University of Oxford}{Biweekly problem classes over one term, across several class groups. Part C (MT 2026, approx.\ 15 students); MSc in Mathematical Modelling and Scientific Computing (MT 2024, MT 2025, approx.\ 30 students). Lecturer: Y. Nakatsukasa.}
+\cventry{in prep.}{Adaptive CUR acquisition for spectro-ptychography}{\collab{with H. Al Daas, M. Meier}}{CUR-based subsampling strategy with the blind CUR estimator as the stopping criterion for spectro-ptychography experiments.}
 
-\cventry{2026}{Mentor, Directed Reading Programme}{University of Oxford}{Weekly small-group sessions over one term, guiding undergraduates through a research-level reading.}
+\cventry{ongoing}{Subsampling for diffuse scattering}{\collab{with J. Bulled, M. Meier}}{}
 
-\cventry{2024}{Marker / Teaching Assistant, Continuous Optimization}{University of Oxford}{Lecturer: C. Cartis.}
+\cventry{ongoing}{Spectra of element-wise matrix functions and CUR for attention}{\collab{with H. Al Daas, L. Prospero}}{}
 
-\cventry{2023}{Marker, Numerical Linear Algebra}{University of Oxford}{Lecturer: J. Tanner.}
+\cventry{ongoing}{CUR as a filter for noisy data}{\collab{with M. Sabaté Landman, M. Meier}}{}
+
+\cventry{ongoing}{Non-negative CUR}{\collab{with M. Sabaté Landman, M. Meier}}{}
+
+\section{Software}
+
+\cventry{2026}{blind-err-cur}{Julia}{Blind error estimation for CUR approximation and the experiments of [1].\newline\cvlink{https://github.com/lorenzolazzarino/blind-err-cur}{github.com/lorenzolazzarino/blind-err-cur}}
+
+\cventry{2026}{loo-estimators-for-gn}{Julia}{Fast leave-one-out-type error estimators for generalized Nyström and the experiments of [4].\newline\cvlink{https://github.com/lorenzolazzarino/loo-estimators-for-gn}{github.com/lorenzolazzarino/loo-estimators-for-gn}}
+
+\cventry{2025}{Subsampling\_imaging\_spectro-microscopy}{MATLAB}{Data-driven subsampling for spectro-microscopy imaging, accompanying [5]; hosted on the GitHub organisation of the STFC Computational Mathematics Group (RALNA).\newline\cvlink{https://github.com/ralna/Subsampling_imaging_spectro-microscopy}{github.com/ralna/Subsampling\_imaging\_spectro-microscopy}}
+
+
+\cventry{2024}{Extracting-accurate-singular-values-from-subspaces}{MATLAB}{Supplementary materials for [2]: singular value extraction methods and numerical experiments.\newline\cvlink{https://github.com/lorenzolazzarino/Extracting-accurate-singular-values-from-subspaces}{github.com/lorenzolazzarino/Extracting-accurate-singular-values-from-subspaces}}
 
 \section{Awards and Funding}
 
@@ -189,7 +229,7 @@
 
 \cventry{2023--2027}{Ada Lovelace Centre Scholarship}{STFC}{Fully funded DPhil studentship.}
 
-\cventry{2022--2023}{Student Faculty Grant}{Faculty of Mathematics and Physics, Charles University}{}
+\cventry{2022--2023}{Student Faculty Grants (two)}{Faculty of Mathematics and Physics, Charles University}{For the team production of Functional Analysis lecture notes in Czech, English and Italian.}
 
 \section{Referee Experience}
 
@@ -198,12 +238,6 @@
 \cventry{2025}{Journal of Mathematical Analysis and Applications}{2 reviews}{}
 
 \cventry{2024}{Linear Algebra and its Applications}{1 review}{}
-
-\section{Academic Activities}
-
-\cventry{2026--2027}{Co-organizer, Numerical Analysis Group Internal Seminar}{University of Oxford}{With Kars Knook.}
-
-\cventry{2024}{Participant, Gene Golub SIAM Summer School}{Quito, Ecuador}{}
 
 \clearpage
 \section{Talks}
@@ -218,18 +252,35 @@
 \subsection{Conference and workshop talks}
 
 \talkentry{22 May 2026}{A-posteriori error estimates for randomized low-rank approximations}{ILAS 2026}{Virginia Tech}
-\talkentry{01 Sep 2025}{Extracting accurate singular values from approximate subspaces}{ENUMATH 2025}{Heidelberg}
-\talkentry{25 Jun 2025}{Extracting accurate singular values from approximate subspaces}{The 30th Biennial Numerical Analysis Conference}{University of Strathclyde}
-\talkentry{20--21 Jan 2025}{Extracting accurate singular values from approximate subspaces}{Due Giorni di Algebra Lineare Numerica e Applicazioni}{Università di Pisa}
+\talkgroup{2024--2025}{Extracting accurate singular values from approximate subspaces}{%
+  \talkvenue{ENUMATH 2025}{Heidelberg}{Sep 2025}\newline
+  \talkvenue{The 30th Biennial Numerical Analysis Conference}{University of Strathclyde}{Jun 2025}\newline
+  \talkvenue{Due Giorni di Algebra Lineare Numerica e Applicazioni}{Università di Pisa}{Jan 2025}\newline
+  \talkvenue{Gene Golub SIAM Summer School 2024}{Quito, Ecuador}{Jul 2024}}
 \talkentry{20--21 Jul 2023}{Numerical approximation of the time-ordered exponential for spin dynamic simulation}{Workshop on Numerical Mathematics}{Charles University, Prague}
 
-\subsection{Other talks and posters}
+\subsection{Other talks}
 
-\talkentry{04 Jun 2026}{Error estimation for randomized low-rank approximations}{Numerical Analysis Group Internal Seminar}{University of Oxford}
-\talkentry{11 May 2026}{Error estimation for randomized low-rank approximations}{PhD Showcase}{RAL Campus}
-\talkentry{17 Mar 2026}{Reducing acquisition time and radiation damage through data-driven experimental design in spectro-microscopy (poster)}{STEM for BRITAIN}{House of Commons, UK Parliament}
-\talkentry{05 Jun 2025}{Reducing acquisition time and radiation damage: data-driven subsampling for spectro-microscopy}{Numerical Analysis Group Internal Seminar}{University of Oxford}
-\talkentry{05 Mar 2024}{Error bound on singular value approximations by generalized Nyström}{Numerical Analysis Group Internal Seminar}{University of Oxford}
+\talkline{2024--2026}{Numerical Analysis Group Internal Seminar}{University of Oxford (2024, 2025, 2026)}
+\talkline{2026}{PhD Showcase}{RAL Campus}
+
+\section{Teaching and Academic Activities}
+
+\cventry{2026--2027}{Co-organizer, Numerical Analysis Group Internal Seminar}{University of Oxford}{With Kars Knook.}
+
+\cventry{2024--2026}{Tutor, Numerical Linear Algebra}{University of Oxford}{Biweekly problem classes over one term, across several class groups. Part C, the fourth and final year of the integrated Master's in Mathematics (2026, approx.\ 15 students); MSc in Mathematical Modelling and Scientific Computing (2024, 2025, approx.\ 35 students). Lecturer: Y. Nakatsukasa.}
+
+\cventry{2026}{Mentor, Directed Reading Programme}{University of Oxford}{Weekly small-group sessions over one term, guiding undergraduates through a research-level reading.}
+
+\cventry{2024}{Marker / Teaching Assistant, Continuous Optimization}{University of Oxford}{Lecturer: C. Cartis.}
+
+\cventry{2023}{Marker, Numerical Linear Algebra}{University of Oxford}{Lecturer: J. Tanner.}
+
+\section{Languages}
+
+\begin{tabularx}{\linewidth}{@{}LR@{}}
+   & Italian (native)\enspace\pipe\enspace English (professional)\enspace\pipe\enspace French (colloquial)
+\end{tabularx}
 
 \vfill
 {\footnotesize\color{cvMuted}\textit{Autorizzo il trattamento dei miei dati personali presenti nel CV ai sensi del Decreto Legislativo 30 giugno 2003, n.~196, e del Regolamento (UE) 2016/679 (GDPR).}\par}
