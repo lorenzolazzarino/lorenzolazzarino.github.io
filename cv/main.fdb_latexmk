@@ -1,7 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1798243222.12286 "/home/lorenzolazzarino/Filen/2-portfolio/personal-website/github/lorenzolazzarino.github.io/cv/main.tex" "main.pdf" "main" 1798243223.13109 0
+["pdflatex"] 1798248040.70981 "main.tex" "main.pdf" "main" 1798248041.26686 0
   "/etc/texmf/web2c/texmf.cnf" 1726226999.40417 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/lorenzolazzarino/Filen/2-portfolio/personal-website/github/lorenzolazzarino.github.io/cv/main.tex" 1798243221.90671 15499 af732cc6b7dfb07590e3caa33116a522 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fira/fir_d4q673.enc" 1570828436 2978 6d777d1174162fa94ff58f36782f4570 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fira/fir_ikmdpu.enc" 1570828436 3312 6e9d81cd2dc02d5b84fe0d69c45b5eee ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertinus-type1/lbts_63ftwl.enc" 1667852677 3243 73fb19a1cddabdecdde1d3bcf83e170e ""
@@ -107,9 +106,9 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1784722940.90006 5352309 6b1e7b0b0393a03b3c7e1e8a0d561a66 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1784722957 7454362 2e1ca5ff11f5714bb23fcbcc1813d785 ""
-  "main.aux" 1798243223.01756 2007 82a199f77902572ba30674d8d3e97fc6 "pdflatex"
-  "main.out" 1798243223.01802 1950 aba157d15888c254d2a76662956b2c28 "pdflatex"
-  "main.tex" 1798243221.90671 15499 af732cc6b7dfb07590e3caa33116a522 ""
+  "main.aux" 1798248041.18723 2007 82a199f77902572ba30674d8d3e97fc6 "pdflatex"
+  "main.out" 1798248041.18801 1950 aba157d15888c254d2a76662956b2c28 "pdflatex"
+  "main.tex" 1798248040.63633 15504 77d9e5780b11e5ae364e23826966343b ""
   (generated)
   "main.aux"
   "main.log"
