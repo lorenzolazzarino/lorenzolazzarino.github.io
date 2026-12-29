@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.7.22)  29 DEC 2026 18:05
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.7.22)  29 DEC 2026 18:30
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -566,11 +566,11 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: ABA157D15888C254D2A76662956B2C28;1950.
  ) 
 Here is how much of TeX's memory you used:
- 12970 strings out of 475509
- 212978 string characters out of 5776664
+ 12969 strings out of 475509
+ 212940 string characters out of 5776664
  1956975 words of memory out of 5000000
  34743 multiletter control sequences out of 15000+600000
- 621097 words of font info for 114 fonts, out of 8000000 for 9000
+ 620983 words of font info for 113 fonts, out of 8000000 for 9000
  395 hyphenation exceptions out of 8191
  75i,12n,79p,1193b,585s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/fira/FiraMono-Bold.pfb></us
@@ -579,7 +579,7 @@ hare/texlive/texmf-dist/fonts/type1/public/libertinus-type1/LibertinusSerif-Bol
 d.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/libertinus-type1/Libert
 inusSerif-Italic.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/libertin
 us-type1/LibertinusSerif-Regular.pfb>
-Output written on main.pdf (3 pages, 367173 bytes).
+Output written on main.pdf (3 pages, 367190 bytes).
 PDF statistics:
  174 PDF objects out of 1000 (max. 8388607)
  127 compressed objects within 2 object streams
